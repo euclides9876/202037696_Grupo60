@@ -1,4 +1,4 @@
-# ESCENARIO 5: Gestión de Voltaje en Banco de Baterías
+# ESCENARIO 5: Gestión de Voltaje en Banco de Baterías (sensor INA219)
 
 voltios = float(input("Ingrese el voltaje inicial de la batería: "))
 chequeo_baterias = True
