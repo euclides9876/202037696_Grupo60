@@ -1,4 +1,4 @@
-# ESCENARIO 5: Script
+# ESCENARIO 5: controlador de carga solar fotovoltaica
 
 mppt_phocos = {
     "0x10": {"hardware_source": "PV_ARRAY", "max_safe_value": 150.0, "system_flag": True},
